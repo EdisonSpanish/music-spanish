@@ -399,3 +399,40 @@ textarea.campo{resize:vertical}
 .nota-f{display:block;margin-top:.4rem;font-size:.82rem;opacity:.85}
 .checklist label{display:flex;gap:.5rem;align-items:flex-start}
 .paciente-dice ul{margin:.3rem 0 0}
+
+/* tests-bloques v1: desplegable «Tests» de la barra */
+.nav-lista .nav-prox{display:flex;align-items:center;gap:.55rem;color:var(--suave,#6b7a86);padding:.4rem .6rem;border-radius:10px;min-height:44px;line-height:1.25;cursor:default}
+.nav-lista .nav-prox .nu{flex:none;width:1.7rem;height:1.7rem;border-radius:50%;background:rgba(43,39,72,.18);color:#fff;display:grid;place-items:center;font-family:var(--titulo);font-weight:700;font-size:.8rem}
+.nav-lista .nav-prox small{font-size:.78rem}
+.nav-tests .nav-lista .nu{width:2rem;border-radius:999px;font-size:.74rem}
+.tests-bloques-medidor{margin:.6rem 0 .2rem}
+.tests-bloques-medidor-txt{margin:0 0 .3rem;font-weight:700;color:var(--pizarra)}
+.tests-bloques-barra{height:.7rem;border-radius:999px;background:rgba(43,39,72,.12);overflow:hidden}
+.tests-bloques-barra i{display:block;height:100%;width:0;background:#2e8b57;border-radius:999px;transition:width .3s}
+.tests-bloques-enlaces{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.tests-bloques-enlaces .btn{text-decoration:none;display:inline-flex;align-items:center}
+#tests-bloques .tarjeta-tg{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;background:var(--papel-claro);border-radius:var(--radio,16px);padding:1rem 1.1rem;box-shadow:0 4px 14px rgba(43,39,72,.1);border-left:6px solid var(--laguna)}
+#tests-bloques .tarjeta-tg .tg-ico{font-size:2.2rem;line-height:1}
+#tests-bloques .tarjeta-tg .tg-txt{flex:1;min-width:14rem}
+#tests-bloques .tarjeta-tg h3{margin:0 0 .2rem}
+#tests-bloques .tarjeta-tg p{margin:.1rem 0}
+.tests-bloques-enlaces .tb-prox{opacity:.6;cursor:default}
+.tb-marca{margin-left:.45rem;font-weight:700;line-height:1}
+.tb-marca.tb-ok{color:#2e8b57;font-size:1.05em}
+.tb-marca.tb-pct{font-size:.78em;font-weight:600;opacity:.85}
+
+/* historia-musica-latina (HE-210) */
+.historia-latina h2 .ico{margin-right:.5rem}
+.tarjeta-historia{border-top:6px solid var(--terracota)}
+.tarjeta-historia .historia-nivel{display:flex;flex-wrap:wrap;gap:.35rem;margin:0 0 .4rem}
+.tarjeta-historia .historia-titulo{font-family:var(--titulo);color:var(--laguna-osc);font-size:1.25rem;margin:.1rem 0 .6rem}
+.tarjeta-historia .historia-es p{margin:.5rem 0;font-size:1.05rem;line-height:1.6}
+.tarjeta-historia .historia-termino{margin:.8rem 0 .3rem;padding:.55rem .9rem;background:var(--papel-claro);border-left:5px solid var(--ocre);border-radius:10px}
+.tarjeta-historia .historia-pregunta{margin:.5rem 0 .2rem;color:var(--pizarra)}
+.tarjeta-historia .historia-controles{margin:.9rem 0 0}
+.tarjeta-historia .historia-en{margin-top:.9rem;padding:.8rem 1rem;background:#fff;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(47,66,84,.12)}
+.tarjeta-historia .historia-en[hidden]{display:none}
+.tarjeta-historia .historia-seccion-en{margin:0 0 .2rem;font-size:.85rem;font-weight:700;color:var(--suave);font-style:italic}
+.tarjeta-historia .historia-titulo-en{font-family:var(--titulo);color:var(--musgo);font-style:italic;font-size:1.08rem;margin:0 0 .4rem}
+.tarjeta-historia .historia-en p{margin:.45rem 0;color:var(--musgo);font-style:italic;line-height:1.55}
+@media(max-width:43.99rem){.tarjeta-historia .historia-es p{font-size:1rem}.tarjeta-historia .historia-controles .btn{width:100%}}

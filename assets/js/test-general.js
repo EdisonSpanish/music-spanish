@@ -1,4 +1,4 @@
-/* Test general — motor reutilizable (Medical y Music comparten el mismo esquema JSON).
+/* Test general y tests por bloques — motor reutilizable (Medical y Music comparten el mismo esquema JSON).
    Lee los datos de <script type="application/json" id="tg-datos"> dentro de <main> (cifrado con la puerta de alumnos)
    y pinta el test en #tg-app. Sin dependencias. */
 (function () {
@@ -472,10 +472,10 @@
     try {
       document.dispatchEvent(new CustomEvent('ejercicio:terminado', {
         detail: {
-          tema: 'test-general',
-          tema_titulo: 'Test general',
-          ejercicio: 'test-general',
-          titulo: 'Test general',
+          tema: D.unidades_bloque ? 'test-bloque-' + String(D.id || '').replace(/^(medical|music)-bloque-/, '') : 'test-general',
+          tema_titulo: D.unidades_bloque ? (D.titulo || 'Test por bloques') : 'Test general',
+          ejercicio: D.unidades_bloque ? (D.id || 'test-bloque') : 'test-general',
+          titulo: D.unidades_bloque ? (D.titulo || 'Test por bloques') : 'Test general',
           numero: 1,
           aciertos: pts,
           total: total,
@@ -496,7 +496,7 @@
     var pct = pts / total * 100, pctTxt = (Math.round(pct * 10) / 10).toLocaleString('es');
     var niv = nivelDe(pct), col = niv.color_hex || COLOR[niv.color] || '#e0a100';
     var res = h('section', { class: 'tg-resultado', 'data-nivel': niv.id || '', 'aria-labelledby': 'tg-res-t' });
-    res.appendChild(h('h1', { id: 'tg-res-t', text: 'Resultado del test general' }));
+    res.appendChild(h('h1', { id: 'tg-res-t', text: (D.unidades_bloque ? 'Resultado del test' : 'Resultado del test general') }));
     /* medidor */
     var ang = -90 + 180 * Math.min(1, pct / 100);
     var med = h('div', { class: 'tg-medidor', 'data-color': niv.color || '' });
