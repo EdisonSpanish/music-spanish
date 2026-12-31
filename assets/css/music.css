@@ -471,3 +471,8 @@ textarea.campo{resize:vertical}
 .glo-badge.cat{background:var(--ocre);color:#2b2112}
 .glo-unidad{margin-left:auto;font-weight:700;color:var(--laguna-osc)}
 @media(max-width:43.99rem){.guia-pasos{grid-template-columns:1fr}.guia-extra .btn{width:100%;justify-content:center}.glo-unidad{margin-left:0}}
+
+/* Margenes de progreso y acceso, 2026-12-31 */
+main#contenido > .mi-progreso-caja{box-sizing:border-box;max-width:var(--ancho);margin:2.4rem auto;padding:0 1.1rem}
+main#contenido > .acceso-gate{box-sizing:border-box;width:calc(100% - 2.2rem);max-width:44rem;margin:2.4rem auto;padding:1.5rem 1.2rem;border-radius:var(--radio,16px)}
+@media(max-width:43.99rem){main#contenido .portada-publica > .acceso-form{box-sizing:border-box;width:calc(100% - 2.2rem);margin-left:auto;margin-right:auto}main#contenido > .acceso-gate .acceso-form{width:100%}}
